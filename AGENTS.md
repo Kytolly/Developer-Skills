@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a collection of general developer skills, extracted from the DeepSeek Harness internal development standards and adapted to be project-agnostic. Each skill lives in `skills/<name>/SKILL.md` and is self-contained.
+This repository is a collection of general software-engineering skills. Each skill lives in `skills/<name>/SKILL.md` and is self-contained.
 
 ## Layout
 

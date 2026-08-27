@@ -10,17 +10,17 @@ Keep repository Markdown as the only editable content source. Treat the site as 
 ## Projection rules
 
 - Edit a published page by changing its canonical Markdown source only.
-- Publish a new page by adding its source and one manifest entry.
+- Publish a new page by adding its source and one manifest entry (source, route, label, section, order).
 - Rename, move, or remove atomically: update the source, the manifest entry, and inbound links in one change.
 - Never commit generated, cache, or dist directories.
-- Normal repo-relative links become site routes for mapped targets and source links for unmapped targets; a missing target fails projection instead of silently breaking.
+- Link behavior: a target in the manifest becomes a site route; an existing target outside it becomes a source link; an image is copied into the generated tree; a missing target fails projection instead of silently breaking.
 
 ## Multilingual pairs
 
-- Keep paired docs (for example `foo.md` + `foo.zh.md`) consistent: an edit on either side obligates the counterpart in the same change.
+- Keep paired docs consistent: an edit on either side obligates the counterpart in the same change.
 - Preserve code blocks and identifiers byte-identically; translate only descriptive prose.
 - Maintain a terminology table and apply it in both directions; never invent a rendering inline.
-- For a small update, translate only the changed units; do not re-translate the whole document.
+- For a small update, translate only the changed units (briefing-driven), never re-translate the whole document. For a new pair, translate the whole document, then verify clause by clause against the source.
 
 ## Validate
 

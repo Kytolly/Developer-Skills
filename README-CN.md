@@ -1,8 +1,8 @@
 # Developer-Skills
 
-面向 DeepSeek Harness 的通用开发者技能合集：代码评审、行文与文档规范、决策记录维护、简化、push 前检查、堆叠 PR 合并、浏览器 GIF 录制、README 生成。
+通用软件工程技能合集：代码评审、行文与文档规范、决策记录维护、简化、push 前检查、堆叠 PR 合并、浏览器 GIF 录制、README 生成。
 
-每个技能都是 `skills/` 下的一个自包含 `SKILL.md`，提炼自 DeepSeek Harness 内部开发规范，并去除了仓库专有引用，使其适用于任意项目。
+每个技能都是 `skills/` 下的自包含 `SKILL.md`。它们编码的是适用于任意代码库的工程规范，以 agent 技能的形式打包，供 DeepSeek Harness（及兼容 harness）发现与运行。
 
 ## 技能
 

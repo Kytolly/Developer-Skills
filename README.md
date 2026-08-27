@@ -1,8 +1,8 @@
 # Developer-Skills
 
-A collection of general developer skills for DeepSeek Harness: code review, prose and documentation standards, decision-record hygiene, simplification, pre-push checks, stacked-PR merging, browser GIF recording, and README generation.
+A collection of general software-engineering skills: code review, prose and documentation standards, decision-record hygiene, simplification, pre-push checks, stacked-PR merging, browser GIF recording, and README generation.
 
-Each skill is a self-contained `SKILL.md` under [`skills/`](skills/). They are extracted from the DeepSeek Harness internal development standards and generalized to apply to any project.
+Each skill is a self-contained `SKILL.md` under [`skills/`](skills/). The standards they encode apply to any codebase; they are packaged as agent skills so DeepSeek Harness (and compatible harnesses) can discover and run them.
 
 ## Skills
 
