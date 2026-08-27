@@ -1,5 +1,5 @@
 ---
-name: decision-records
+name: skill-developer-decision-records
 description: Add, audit, prune, archive, or restore decision records (ADR-style notes) by judging each on its future decision value, not its age or word count. Use when maintaining a decision log, auditing which records still constrain work, or archiving or rejecting obsolete decisions.
 ---
 

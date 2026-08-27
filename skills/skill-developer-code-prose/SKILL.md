@@ -1,5 +1,5 @@
 ---
-name: code-prose
+name: skill-developer-code-prose
 description: Write, review, restore, trim, or audit prose across Markdown, JSDoc, code and test comments, prompts, descriptions, diagnostics, and CLI/UI strings. Use when writing comments or docs, or when asked to trim, audit, or improve prose or documentation structure.
 ---
 

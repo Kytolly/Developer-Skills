@@ -1,5 +1,5 @@
 ---
-name: merge-stacked-prs
+name: skill-developer-merge-stacked-prs
 description: Land a stack of dependent GitHub PRs through GitHub's native stack object and gh stack merge, instead of merging and retargeting individual PRs by hand. Use when merging a stack, a PR whose base is another open PR's branch, or several related PRs in sequence.
 ---
 

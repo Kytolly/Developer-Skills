@@ -1,5 +1,5 @@
 ---
-name: record-browser-gif
+name: skill-developer-record-browser-gif
 description: Record a browser or Web UI interaction demo as an optimized, deterministic GIF. Use when asked to record a GIF that demonstrates a browser workflow, and for any change to user-visible UI that needs a demonstration.
 ---
 

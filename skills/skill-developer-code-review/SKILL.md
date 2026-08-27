@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: skill-developer-code-review
 description: Perform a read-only, defect-first review of a code change (uncommitted diff, base-branch diff, a commit, or a pull request) and return every actionable finding ordered by severity. Use when reviewing a pull request, a diff, or a commit.
 ---
 

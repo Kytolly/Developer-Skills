@@ -1,7 +1,7 @@
 ---
-name: readme
+name: skill-readme
 description: Generate a high-quality, code-consistent README for a repository using a dual-engine approach - code analysis (ground truth) plus user interview (intent). Use when the user asks to generate, write, update, or restructure a README.
-whenToUse: Use for /readme, generate README, write README, update README, or restructure an existing README.
+whenToUse: Use for /skill-readme, generate README, write README, update README, or restructure an existing README.
 ---
 
 # README Generation

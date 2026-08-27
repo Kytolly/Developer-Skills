@@ -1,5 +1,5 @@
 ---
-name: pre-push-checks
+name: skill-developer-pre-push-checks
 description: Run the smallest set of tests and checks that cover the outgoing (or just-published) diff before pushing, instead of reflexively running the full suite. Use before pushing, force-pushing, marking ready for review, or claiming checks pass.
 ---
 

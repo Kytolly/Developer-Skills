@@ -1,5 +1,5 @@
 ---
-name: doc-site
+name: skill-developer-doc-site
 description: Keep a documentation website as a tested projection of a single Markdown source of truth, and maintain multilingual doc pairs. Use when publishing, updating, moving, or removing doc-site pages, diagnosing a missing page, fixing projected links, or maintaining translated doc pairs.
 ---
 

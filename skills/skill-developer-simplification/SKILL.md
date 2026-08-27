@@ -1,5 +1,5 @@
 ---
-name: simplification
+name: skill-developer-simplification
 description: Find and prove non-obvious simplification candidates - dead, duplicated, speculative, over-built, or hand-rolled-where-a-dependency-exists code - and turn them into evidence-backed proposals. Use when asked to find things to simplify, remove dead code, or audit complexity.
 ---
 
